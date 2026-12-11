@@ -1,0 +1,105 @@
+
+/* Basic page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Main page container */
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+/* Website heading */
+header {
+    background-color: #222222;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 3px;
+}
+
+header h1 {
+    font-size: 20px;
+    margin: 0;
+}
+
+/* Product card */
+.product-card {
+    width: 280px;
+    background-color: white;
+    border: 1px solid #dddddd;
+    padding: 10px;
+    margin: auto;
+    border-radius: 5px;
+}
+
+/* Product image area */
+.product-image {
+    height: 150px;
+    background-color: #eeeeee;
+    border: 1px solid #dddddd;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+/* T-shirt design */
+.tshirt {
+    width: 105px;
+    height: 120px;
+    background-color: #08794b;
+    clip-path: polygon(
+        20% 0, 38% 0, 44% 7%, 56% 7%, 62% 0,
+        80% 0, 100% 18%, 87% 35%, 78% 28%,
+        78% 100%, 22% 100%, 22% 28%, 13% 35%, 0 18%
+    );
+}
+
+/* Product information */
+.product-details h2 {
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.description {
+    font-size: 11px;
+    color: #666666;
+    margin: 5px 0;
+}
+
+/* Product price */
+.price {
+    color: green;
+    font-size: 13px;
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+.price span {
+    color: gray;
+    font-size: 11px;
+    text-decoration: line-through;
+    font-weight: normal;
+}
+
+/* Add to Cart button */
+button {
+    width: 100%;
+    background-color: #0066cc;
+    color: white;
+    border: none;
+    padding: 9px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+/* Button hover effect */
+button:hover {
+    background-color: #004c99;
+}
