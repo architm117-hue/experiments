@@ -1,0 +1,35 @@
+
+header {
+    display: block;
+    background-color: lightgray;
+    text-align: center;
+    padding: 10px;
+}
+
+nav {
+    border: 1px solid black;
+    height: 100px;
+    padding: 5px;
+}
+
+.menu a {
+    display: inline;
+    background-color: lightblue;
+    padding: 5px;
+    margin: 2px;
+}
+
+.items span {
+    display: inline-block;
+    background-color: lightgreen;
+    padding: 5px;
+    margin: 2px;
+}
+
+.clear {
+    clear: both;
+}
+
+.items {
+    float: left;
+}
