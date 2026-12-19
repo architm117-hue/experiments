@@ -1,0 +1,72 @@
+
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #222;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+
+.navbar h2 {
+    font-size: 22px;
+}
+
+/* Menu */
+ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Buttons */
+.buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.buttons a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Content */
+.content {
+    padding: 20px;
+}
+
+/* Tablet */
+@media screen and (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+/* Mobile */
+@media screen and (max-width: 480px) {
+    ul {
+        flex-direction: column;
+        text-align: center;
+        padding: 0;
+    }
+
+    .buttons {
+        margin: 10px;
+    }
+}
